@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mafelelong Stay | Guest Lodge</title>
+</head>
+
+<body>
+
+<header>
+    <h1>MAFELELONG STAY</h1>
+    <h3>Guest Lodge</h3>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2 style="color: white; border-bottom: none; font-size: 2.8rem;">Welcome to your Oasis</h2>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: auto; text-shadow: 1px 1px 4px rgba(0,0,0,0.7);">
+            We believe that travel is about the feeling of coming home, even when you're miles away.
+        </p>
+        <a href="#contact" class="btn">BOOK YOUR STAY</a>
+    </div>
+</section>
+
+<div class="container">
+    <section>
+        <h2>Our Story</h2>
+        <p>Nestled in the heart of Leagajang, our guest lodge was born out of a passion for authentic hospitality and a love for our local community. Whether you're here for city gems or a quiet recharge, we've designed every inch of our space with your peace of mind in mind.</p>
+    </section>
+    
+    <section style="margin-top: 40px;">
+        <h2>Explore Our Rooms</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <h3>House 1 (6 Sleeper)</h3>
+                <div class="slideshow-container" id="slideshow-1">
+                    <div class="slide"><img src="House1.jpg" alt="House 1"></div>
+                    <div class="slide"><img src="Bedroom1.jpg" alt="Bedroom"></div>
+                    <div class="slide"><img src="Kitchen.jpg" alt="Kitchen"></div>
+                    <div class="slide"><img src="Lounge.jpg" alt="Lounge"></div>
+					<div class="slide"><img src="Bathroom.jpg" alt="Bathroom"></div>
+					<div class="slide"><img src="Bathroom2.jpg" alt="Bathroom"></div>
+					<div class="slide"><img src="Shower.jpg" alt="Shower"></div>
+                    <a class="prev" onclick="changeSlide(-1, 0)">&#10094;</a>
+                    <a class="next" onclick="changeSlide(1, 0)">&#10095;</a>
+                </div>
+                <p>Features three bedrooms with queen-sized beds, kitchennet, and a cozy lounge area.</p>
+                <p class="price">Starting at R650 p/n</p>
+            </div>
+            
+            <div class="card">
+                <h3>House 2 (3 Sleeper)</h3>
+                <div class="slideshow-container" id="slideshow-2">
+                    <div class="slide"><img src="House2.jpg" alt="House 2"></div>
+                    <div class="slide"><img src="Bedroom2.jpg" alt="Bedroom"></div>
+                    <div class="slide"><img src="Kitchennet2.jpg" alt="Kitchen"></div>
+					<div class="slide"><img src="Bathroom.jpg" alt="Bathroom"></div>
+					<div class="slide"><img src="Bathroom2.jpg" alt="Bathroom"></div>
+                    <a class="prev" onclick="changeSlide(-1, 1)">&#10094;</a>
+                    <a class="next" onclick="changeSlide(1, 1)">&#10095;</a>
+                </div>
+                <p>Features a king-sized bed and a three-quarter bed. Perfect for small families.</p>
+                <p class="price">Starting at R850 p/n</p>
+            </div>
+            
+            <div class="card">
+                <h3>House 4 (4 Sleeper)</h3>
+                <div class="slideshow-container" id="slideshow-3">
+                    <div class="slide"><img src="House4.jpg" alt="House 4"></div>
+                    <div class="slide"><img src="Bedroom4.jpg" alt="Bedroom"></div>
+                    <div class="slide"><img src="Kitchennet4.jpg" alt="Kitchen"></div>
+					<div class="slide"><img src="Bathroom.jpg" alt="Bathroom"></div>
+					<div class="slide"><img src="Bathroom2.jpg" alt="Bathroom"></div>
+                    <a class="prev" onclick="changeSlide(-1, 2)">&#10094;</a>
+                    <a class="next" onclick="changeSlide(1, 2)">&#10095;</a>
+                </div>
+                <p>Room 1 & 2: Features a king-sized bed and a three-quarter bed.</p>
+                <p class="price">Starting at R850 p/n</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="margin-top: 60px;">
+        <h2>Contact & Bookings</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Send us a Message</h3>
+                <form action="https://formspree.io/f/xqegdgvn" method="POST" class="contact-form">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <textarea name="message" rows="5" placeholder="Tell us your check-in dates and number of guests..." required></textarea>
+                    <button type="submit" class="btn">SEND ENQUIRY</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Get in Touch</h3>
+                <p><strong>📍 Address:</strong> Leagajang, South Africa</p>
+                <p><strong>📞 Phone:</strong> <a href="tel:0829384567" style="color: inherit;">082 938 4567</a> / <a href="tel:0784234282" style="color: inherit;">078 423 4282</a></p>
+                <p><strong>📧 Email:</strong> <a href="mailto:sdmalatji@gmail.com" style="color: inherit;">sdmalatji@gmail.com</a></p>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="margin-top: 60px;">
+        <h2>House Rules</h2>
+        <div class="rules-list">
+            <p><strong>🕒 Check-In:</strong> 15:00 - 21:00 PM | <strong>Check-Out:</strong> 11:00 AM</p>
+            <p><strong>🚭 Smoking:</strong> Outdoors Only. 100% Smoke-free interior.</p>
+            <p><strong>🤫 Quiet Hours:</strong> 23:00 PM - 06:00 AM.</p>
+            <p><strong>🐾 Pets:</strong> We maintain a pet-free environment.</p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Mafelelong Stay Guest Lodge</p>
+    <p>Leagajang, North West, South Africa | 082 938 4567 / 078 423 4282</p>
+</footer>
+
+</body>
+</html>
